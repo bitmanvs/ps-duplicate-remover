@@ -1,0 +1,20 @@
+{
+  "name": "ps-duplicate-remover",
+  "version": "1.0.0",
+  "description": "Remove duplicate email addresses from text files",
+  "main": "removeDuplicates.js",
+  "type": "module",
+  "scripts": {
+    "start": "node removeDuplicates.js input.txt output.txt",
+    "remove-duplicates": "node removeDuplicates.js"
+  },
+  "keywords": [
+    "duplicate",
+    "email",
+    "remover",
+    "deduplication"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+
